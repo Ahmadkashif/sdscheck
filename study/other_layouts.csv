@@ -1,0 +1,6 @@
+sheet,url,date,un,name,class,other_classes,pg,hazards,flash_c,boiling_c
+m3,https://www.methanex.com/sites/default/files/safety/SDS-2014/Canada-USA/Methanol-VT-EN.pdf,2018-07-03,UN1230,methanol,3,,II,flam:2;oral:3;dermal:3,11,64.7
+m4,https://www.methanex.com/wp-content/uploads/UL-Methanol-CL_Chile_EN_12.12.2022.pdf,2022-12-12,UN1230,methanol,3,6.1,II,flam:2;oral:3;dermal:3,11,64.7
+m5,https://www.methanex.com/wp-content/uploads/UL-METHANOL-SG_EN_02.09.2023.pdf,2023-02-09,UN1230,methanol,3,6.1,II,flam:2;oral:3;dermal:3,11,64.7
+o4,https://safety-kleen.com/sites/g/files/bdczcs371/files/2019-05/820217%20rev%208-18.pdf,2018-08-22,UN1090,acetone,3,,II,flam:2;dermal:4,-20,56.2
+o5,https://www.uvm.edu/cosmolab/msds/Acetonemsds.pdf,2018-10-05,UN1090,acetone,3,,II,flam:2,-20,56

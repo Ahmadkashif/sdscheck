@@ -1,0 +1,172 @@
+{
+ "note": "The first run on the held-out sheets, with the code frozen before they were read. Later fixes are not in it.",
+ "held_out_sheets": 98,
+ "fields": {
+  "date": {
+   "sheets": 98,
+   "sdscheck": 98,
+   "baseline": 98
+  },
+  "status": {
+   "sheets": 98,
+   "sdscheck": 98,
+   "baseline": 98
+  },
+  "hazards": {
+   "sheets": 32,
+   "sdscheck": 29,
+   "baseline": 30,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 66
+  },
+  "un": {
+   "sheets": 19,
+   "sdscheck": 19,
+   "baseline": 19,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 79
+  },
+  "name": {
+   "sheets": 19,
+   "sdscheck": 19,
+   "baseline": 9,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 79
+  },
+  "class": {
+   "sheets": 19,
+   "sdscheck": 19,
+   "baseline": 19,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 79
+  },
+  "other_classes": {
+   "sheets": 19,
+   "sdscheck": 15,
+   "baseline": 18,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 93
+  },
+  "pg": {
+   "sheets": 19,
+   "sdscheck": 19,
+   "baseline": 19,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 81
+  },
+  "flash_c": {
+   "sheets": 10,
+   "sdscheck": 10,
+   "baseline": 8,
+   "invented": {
+    "sdscheck": 0,
+    "baseline": 0
+   },
+   "without": 88
+  },
+  "boiling_c": {
+   "sheets": 16,
+   "sdscheck": 13,
+   "baseline": 9,
+   "invented": {
+    "sdscheck": 1,
+    "baseline": 1
+   },
+   "without": 82
+  }
+ },
+ "wrong": [
+  [
+   "2860",
+   "hazards",
+   "{'carc:2', 'repr:1B'}",
+   "set()"
+  ],
+  [
+   "350c",
+   "hazards",
+   "{'eye:1', 'oral:4', 'single:3', 'skin:2'}",
+   "{'eye:1', 'single:3', 'skin:2'}"
+  ],
+  [
+   "607",
+   "hazards",
+   "{'carc:1', 'repeat:1'}",
+   "{'carc:1', 'single:1'}"
+  ],
+  [
+   "3389",
+   "other_classes",
+   "6.1",
+   ""
+  ],
+  [
+   "4322d",
+   "other_classes",
+   "8",
+   ""
+  ],
+  [
+   "8446",
+   "other_classes",
+   "6.1",
+   ""
+  ],
+  [
+   "8690",
+   "other_classes",
+   "6.1",
+   ""
+  ],
+  [
+   "2778",
+   "boiling_c",
+   "37.8",
+   "43.7"
+  ],
+  [
+   "4322d",
+   "boiling_c",
+   "101",
+   ""
+  ],
+  [
+   "723e",
+   "boiling_c",
+   "219",
+   "-255.6"
+  ]
+ ],
+ "held_out_flags": [
+  [
+   "4322d",
+   "conflict",
+   "corrosive",
+   "section 2 says skin corrosion, category 1; section 14 covers only class 7"
+  ],
+  [
+   "8230",
+   "conflict",
+   "number",
+   "section 14 says UN3245"
+  ]
+ ]
+}
