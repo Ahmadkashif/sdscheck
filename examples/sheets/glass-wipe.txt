@@ -1,0 +1,26 @@
+SAFETY DATA SHEET (made-up example, not a real product)
+
+1. IDENTIFICATION
+Product name: Glass Wipe IPA
+Supplier: Example Coatings (made up)
+Revision date: 2026-05-20
+
+2. HAZARD(S) IDENTIFICATION
+Classification
+Flammable liquids             Category 2
+Eye irritation                Category 2A
+Label elements
+See the label.
+
+9. PHYSICAL AND CHEMICAL PROPERTIES
+Flash point (closed cup): 12 °C (54 °F)
+Initial boiling point: 82 °C
+
+14. TRANSPORT INFORMATION
+DOT: UN1291, Isopropanol, Class 3, Packing Group II
+
+15. REGULATORY INFORMATION
+Not filled in for this example.
+
+16. OTHER INFORMATION
+Revision number 1

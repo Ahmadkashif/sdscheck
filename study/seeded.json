@@ -1,0 +1,53 @@
+{
+ "sheets": 37,
+ "errors": {
+  "one wrong digit in the UN number": {
+   "tried": 37,
+   "sdscheck": 37,
+   "sdscheck conflict": 37,
+   "table lookup": 27,
+   "seen by comparing with the original": 37
+  },
+  "another class in section 14": {
+   "tried": 37,
+   "sdscheck": 37,
+   "sdscheck conflict": 37,
+   "table lookup": 37,
+   "seen by comparing with the original": 37
+  },
+  "another packing group in section 14": {
+   "tried": 31,
+   "sdscheck": 30,
+   "sdscheck conflict": 24,
+   "table lookup": 18,
+   "seen by comparing with the original": 31
+  },
+  "section 14 says not regulated": {
+   "tried": 37,
+   "sdscheck": 37,
+   "sdscheck conflict": 29,
+   "table lookup": 0,
+   "seen by comparing with the original": 37
+  },
+  "section 14 copied from another product": {
+   "tried": 37,
+   "sdscheck": 37,
+   "sdscheck conflict": 29,
+   "table lookup": 0,
+   "seen by comparing with the original": 37
+  },
+  "transport hazards missing from section 2": {
+   "tried": 37,
+   "sdscheck": 35,
+   "sdscheck conflict": 0,
+   "table lookup": 0,
+   "seen by comparing with the original": 37
+  }
+ },
+ "flags on the unchanged sheets": {
+  "2299": [
+   "section 9 gives the flash point as 40 °C and 40 °F"
+  ]
+ },
+ "lookup flags on the unchanged sheets": []
+}

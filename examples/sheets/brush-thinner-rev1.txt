@@ -1,0 +1,26 @@
+SAFETY DATA SHEET (made-up example, not a real product)
+
+1. IDENTIFICATION
+Product name: Brush Thinner 40
+Supplier: Example Coatings (made up)
+Revision date: 2025-03-04
+
+2. HAZARD(S) IDENTIFICATION
+Classification
+Flammable liquids             Category 3
+Eye irritation                Category 2A
+Label elements
+See the label.
+
+9. PHYSICAL AND CHEMICAL PROPERTIES
+Flash point (closed cup): 27 °C (81 °F)
+Initial boiling point: 126 °C
+
+14. TRANSPORT INFORMATION
+DOT: UN1263, Paint related material, Class 3, Packing Group III
+
+15. REGULATORY INFORMATION
+Not filled in for this example.
+
+16. OTHER INFORMATION
+Revision number 1

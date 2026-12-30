@@ -1,0 +1,138 @@
+{
+ "note": "The first run on sheets in other layouts, before any fix for them. Sheets were later taken out because their sites' terms do not allow this use or could not be read, not because of their scores. Too few are left for a fair figure.",
+ "fields": {
+  "date": {
+   "sheets": 5,
+   "sdscheck": 4,
+   "baseline": 2
+  },
+  "un": {
+   "sheets": 5,
+   "sdscheck": 4,
+   "baseline": 5
+  },
+  "name": {
+   "sheets": 5,
+   "sdscheck": 3,
+   "baseline": 2
+  },
+  "class": {
+   "sheets": 5,
+   "sdscheck": 4,
+   "baseline": 0
+  },
+  "other_classes": {
+   "sheets": 5,
+   "sdscheck": 4,
+   "baseline": 3
+  },
+  "pg": {
+   "sheets": 5,
+   "sdscheck": 4,
+   "baseline": 2
+  },
+  "hazards": {
+   "sheets": 5,
+   "sdscheck": 3,
+   "baseline": 5
+  },
+  "flash_c": {
+   "sheets": 5,
+   "sdscheck": 3,
+   "baseline": 3
+  },
+  "boiling_c": {
+   "sheets": 5,
+   "sdscheck": 4,
+   "baseline": 4
+  }
+ },
+ "wrong": [
+  [
+   "m3",
+   "name",
+   "methanol",
+   ""
+  ],
+  [
+   "m4",
+   "hazards",
+   "{'dermal:3', 'flam:2', 'oral:3'}",
+   "set()"
+  ],
+  [
+   "m5",
+   "other_classes",
+   "6.1",
+   "6"
+  ],
+  [
+   "o4",
+   "un",
+   "UN1090",
+   ""
+  ],
+  [
+   "o4",
+   "name",
+   "acetone",
+   ""
+  ],
+  [
+   "o4",
+   "class",
+   "3",
+   ""
+  ],
+  [
+   "o4",
+   "pg",
+   "II",
+   ""
+  ],
+  [
+   "o4",
+   "hazards",
+   "{'dermal:4', 'flam:2'}",
+   "set()"
+  ],
+  [
+   "o4",
+   "flash_c",
+   "-20",
+   ""
+  ],
+  [
+   "o4",
+   "boiling_c",
+   "56.2",
+   ""
+  ],
+  [
+   "o5",
+   "date",
+   "2018-10-05",
+   ""
+  ],
+  [
+   "o5",
+   "flash_c",
+   "-20",
+   "-17"
+  ]
+ ],
+ "flags": [
+  [
+   "o4",
+   "unread",
+   "unread",
+   "no transport statement was found"
+  ],
+  [
+   "o5",
+   "look",
+   "date",
+   "no date was found"
+  ]
+ ]
+}

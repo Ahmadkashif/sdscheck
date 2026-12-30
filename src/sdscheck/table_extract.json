@@ -1,0 +1,144 @@
+{
+ "source": "https://www.ecfr.gov/current/title-49/section-172.101",
+ "as_of": "2026-12-28",
+ "complete": false,
+ "note": "A short extract for the made-up example sheets only. 'sdscheck table' downloads the full table.",
+ "absent": [
+  "UN1291"
+ ],
+ "rows": [
+  {
+   "id": "UN1090",
+   "name": "Acetone",
+   "proper": [
+    "Acetone"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "II",
+   "labels": "3"
+  },
+  {
+   "id": "UN1789",
+   "name": "Hydrochloric acid",
+   "proper": [
+    "Hydrochloric acid"
+   ],
+   "symbol": "",
+   "class": "8",
+   "pg": "II",
+   "labels": "8"
+  },
+  {
+   "id": "UN1789",
+   "name": "Hydrochloric acid",
+   "proper": [
+    "Hydrochloric acid"
+   ],
+   "symbol": "",
+   "class": "8",
+   "pg": "III",
+   "labels": "8"
+  },
+  {
+   "id": "UN1791",
+   "name": "Hypochlorite solutions",
+   "proper": [
+    "Hypochlorite solutions"
+   ],
+   "symbol": "",
+   "class": "8",
+   "pg": "II",
+   "labels": "8"
+  },
+  {
+   "id": "UN1791",
+   "name": "Hypochlorite solutions",
+   "proper": [
+    "Hypochlorite solutions"
+   ],
+   "symbol": "",
+   "class": "8",
+   "pg": "III",
+   "labels": "8"
+  },
+  {
+   "id": "UN1219",
+   "name": "Isopropanol or Isopropyl alcohol",
+   "proper": [
+    "Isopropanol",
+    "Isopropyl alcohol"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "II",
+   "labels": "3"
+  },
+  {
+   "id": "UN1263",
+   "name": "Paint (including paint, lacquer, enamel, stain, shellac solutions, varnish, polish, liquid filler and liquid lacquer base)",
+   "proper": [
+    "Paint"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "I",
+   "labels": "3"
+  },
+  {
+   "id": "UN1263",
+   "name": "Paint (including paint, lacquer, enamel, stain, shellac solutions, varnish, polish, liquid filler and liquid lacquer base)",
+   "proper": [
+    "Paint"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "II",
+   "labels": "3"
+  },
+  {
+   "id": "UN1263",
+   "name": "Paint (including paint, lacquer, enamel, stain, shellac solutions, varnish, polish, liquid filler and liquid lacquer base)",
+   "proper": [
+    "Paint"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "III",
+   "labels": "3"
+  },
+  {
+   "id": "UN1263",
+   "name": "Paint related material including paint thinning, drying, removing, or reducing compound",
+   "proper": [
+    "Paint related material"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "I",
+   "labels": "3"
+  },
+  {
+   "id": "UN1263",
+   "name": "Paint related material including paint thinning, drying, removing, or reducing compound",
+   "proper": [
+    "Paint related material"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "II",
+   "labels": "3"
+  },
+  {
+   "id": "UN1263",
+   "name": "Paint related material including paint thinning, drying, removing, or reducing compound",
+   "proper": [
+    "Paint related material"
+   ],
+   "symbol": "",
+   "class": "3",
+   "pg": "III",
+   "labels": "3"
+  }
+ ]
+}

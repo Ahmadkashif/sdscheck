@@ -1,0 +1,66 @@
+{
+ "note": "The first run on more sheets in other layouts, after the fixes for the first ones and before any fix for these. Sheets were later taken out because their sites' terms do not allow this use or could not be read, not because of their scores. Too few are left for a fair figure.",
+ "fields": {
+  "date": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 1
+  },
+  "un": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 2
+  },
+  "name": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 0
+  },
+  "class": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 0
+  },
+  "other_classes": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 2
+  },
+  "pg": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 0
+  },
+  "hazards": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 1
+  },
+  "flash_c": {
+   "sheets": 2,
+   "sdscheck": 1,
+   "baseline": 0
+  },
+  "boiling_c": {
+   "sheets": 2,
+   "sdscheck": 2,
+   "baseline": 0
+  }
+ },
+ "wrong": [
+  [
+   "s2",
+   "flash_c",
+   "<-7",
+   "7"
+  ]
+ ],
+ "flags": [
+  [
+   "s2",
+   "look",
+   "units",
+   "section 9 gives the flash point as 7 °C and 19.4 °F"
+  ]
+ ]
+}

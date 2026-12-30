@@ -1,0 +1,26 @@
+SAFETY DATA SHEET (made-up example, not a real product)
+
+1. IDENTIFICATION
+Product name: Drain Opener X
+Supplier: Example Coatings (made up)
+Revision date: 2026-02-10
+
+2. HAZARD(S) IDENTIFICATION
+Classification
+Skin corrosion                Category 1B
+Serious eye damage            Category 1
+Label elements
+See the label.
+
+9. PHYSICAL AND CHEMICAL PROPERTIES
+Flash point (closed cup): not applicable
+Initial boiling point: 104 °C
+
+14. TRANSPORT INFORMATION
+DOT: Not regulated.
+
+15. REGULATORY INFORMATION
+Not filled in for this example.
+
+16. OTHER INFORMATION
+Revision number 3
